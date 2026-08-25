@@ -1,50 +1,27 @@
 # Hi 👋, I'm Suryakant Maurya
 
-🚀 Building **IndiSafe** — an Open Source Search Engine for India 🇮🇳
-💻 Focused on Backend Systems, Search Architecture & Performance
+🎓 **IT Diploma Student** at **Bhagwan Mahavir University, Surat**
 
-### 👤 About Me
+<p align="center">
+  <img src="https://bmusurat.ac.in/bmu_website_static/static/images/bmu_logo.webp" width="100" />
+</p>
 
-* 🎓 IT Diploma Student (Surat)
-* 🧠 Interested in how systems actually work (not just using them)
-* 🔍 Currently exploring search engines, indexing & ranking systems
-* ⚙️ I like building things from scratch and understanding internals
+### 👨‍💻 About Me
 
-### 🔍 IndiSafe (Core Project)
+* 🚀 Building **[DevSmith](https://github.com/mauryasuryakant)** — a project assembler that builds applications from reusable templates.
+* ⚡ Learning **JavaScript / TypeScript** and **Go**
+* 🧠 Interested in backend development, systems, and learning by building.
 
-An open-source search engine built for India.
+### 🛠️ Tech
 
-**Vision:**
-Build a transparent, independent search system.
+`JavaScript` `TypeScript` `Go` `Java` `C++` `Next.js` `MongoDB` `Git`
 
-**Current Focus:**
+### 🤨 Wanna Meet Me?
 
-* Basic search prototype
-* Understanding crawling & indexing
-* Backend architecture
+Run this in your terminal:
 
-**Future Goals:**
+```bash
+npx mauryasuryakant
+```
 
-* Distributed crawling
-* Ranking algorithms
-* Scalable infrastructure
-
-### 🛠️ Tech Stack
-
-* Java (Core backend learning)
-* Linux (daily environment)
-* Git & GitHub
-* Basic Databases (MySQL)
-* Networking fundamentals (learning)
-
-### 📚 Currently Learning
-
-* Search engine architecture
-* Backend performance optimization
-* System design basics
-* Networking & protocols
-
-### 🌐 Connect
-
-* GitHub: https://github.com/mauryasuryakant
-* LinkedIn: (your link)
+Because apparently, **my name needed to be executable.** 😂💀
