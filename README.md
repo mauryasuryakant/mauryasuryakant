@@ -35,7 +35,7 @@
 Run this in your terminal:
 
 ```bash
-npx mauryasuryakant
+npx mauryasuryakant@latest
 ```
 
 Because apparently, **my name needed to be executable.** 😂💀
